@@ -1,0 +1,1 @@
+Welcome to the pixel2html-generator wiki!
