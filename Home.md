@@ -1,1 +1,2 @@
-Welcome to the pixel2html-generator wiki!
+- (Running the Pixel2HTML Generator)[https://github.com/Pixel2HTML/pixel2html-generator/wiki/Running-the-Pixel2HTML-Generator]
+- (Using other styles preprocessor language)[https://github.com/Pixel2HTML/pixel2html-generator/wiki/Using-other-styles-preprocessor-language]
