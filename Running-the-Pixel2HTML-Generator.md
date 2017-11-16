@@ -50,3 +50,8 @@ Here an example of it's structure:
   "jQuery": true
 }
 ```
+
+Once you answered all the question, you can hit at:
+```
+$ yo pixel2html
+```
